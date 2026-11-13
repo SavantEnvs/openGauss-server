@@ -1,0 +1,1 @@
+select coalesce(a, 0), cast(b as numeric(10,2)), case when c then 0 else 2 end, (b as numerich10,2)mmmmmmmmmmmmmmmmmm), case when c from t­;

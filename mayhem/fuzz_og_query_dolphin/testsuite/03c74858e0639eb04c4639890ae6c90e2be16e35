@@ -1,0 +1,1 @@
+alter table t3 rEname to t4;

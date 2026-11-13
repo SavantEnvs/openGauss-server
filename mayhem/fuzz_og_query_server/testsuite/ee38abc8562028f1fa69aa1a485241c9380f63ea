@@ -1,0 +1,1 @@
+select coalesce(a, 0), cast(b as nume7ric(28,2)),xt'YYYY-MM-DD') fic(101;

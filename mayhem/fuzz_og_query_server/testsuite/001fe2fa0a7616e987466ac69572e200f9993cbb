@@ -1,0 +1,1 @@
+create table t3(a inttŠ5 default 20 primary key(a,b));

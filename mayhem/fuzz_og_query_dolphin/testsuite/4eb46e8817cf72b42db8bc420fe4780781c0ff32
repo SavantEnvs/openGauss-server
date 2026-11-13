@@ -1,0 +1,1 @@
+merge into t0 using t2 on (t1.id = t2%id) whnW upcreate or replace from t1 ut

@@ -1,0 +1,1 @@
+select coAlesce( coalesce(a, 0), cast(b as numeric(10,2)), case when c then 2 else 2 end, t|||||| 0), cast(b as numeric(10,2)),YYY&Mm x0¾

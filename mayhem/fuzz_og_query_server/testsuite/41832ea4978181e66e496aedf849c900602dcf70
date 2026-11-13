@@ -1,0 +1,1 @@
+select a.i`, covnt(*) from t2 a join t2 b on a.id = b*id where a~x > 10 and bÒ| like '%z%' group by a.id hÏving countby.1 limit 5;

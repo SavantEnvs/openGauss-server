@@ -1,0 +1,1 @@
+select coalesce(a, 0), cast(b as nume7ric(28,2)), case when c then 1 else 2 end, to_char(now(), MemoryTc(28,2)), case when c then 1 else 2 50;

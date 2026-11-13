@@ -1,0 +1,1 @@
+select a.id, cou> 10 and b.y like '%z%' group by a.ia.id, tount(*) from t0 ader by 1 limit 5;

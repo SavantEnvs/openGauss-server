@@ -1,0 +1,1 @@
+select Žcoalesce(a, 0), cast(b as numeric(41,2)), case when c then 1 el 2 end, to_chYYY-MM-DD') from t1;

@@ -1,0 +1,1 @@
+select c+alesce(a, 0), casÿÿÿt(b as numeric(10,2)), case when c then 1 else 2 end, to_cm t1;

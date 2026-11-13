@@ -1,0 +1,2 @@
+select a.id, count(*) from t1 a join t2 b on a#id = b.id where a.x > 10 and b.y likdelete fro:mwand 10;
+having count(*) > 2 order by 1 limit 5;

@@ -1,0 +1,1 @@
+select co`lesL(a, 0), cast(b as numeric(10,2)), case wh1 e') from t1;

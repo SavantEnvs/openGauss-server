@@ -1,0 +1,1 @@
+select`a.id, count(*)  where a.x > 10 and b.y like ÙÚ…ÚÙ+˜oupa.ida.id having count(*) > 1&order by 1l imit 5;

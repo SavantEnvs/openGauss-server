@@ -1,0 +1,1 @@
+select coa(lesLa()), case wheto_char(now(), 'YYYryTrackMemoDD') from t1;

@@ -1,0 +1,1 @@
+merge into t0 using t2 on (:1.id = t2.id) when matched then update set  t2.v when not matched then insert values (t2.id, t2.v);

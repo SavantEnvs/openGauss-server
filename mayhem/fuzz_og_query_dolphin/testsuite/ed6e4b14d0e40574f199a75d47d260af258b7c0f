@@ -1,0 +1,1 @@
+select a.id, count(*) from t5 a join t2 b on a.id = b.id where ae a.x > 10 and b(*) > 1 order by 1 limit 5;

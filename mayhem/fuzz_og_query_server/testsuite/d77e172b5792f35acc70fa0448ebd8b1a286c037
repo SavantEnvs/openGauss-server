@@ -1,0 +1,1 @@
+create unique index  on t1 using btree (a desc, 2222222222222222222222222lower(b)) where a > 0;

@@ -1,0 +1,1 @@
+beginŒÿÿÿÿÿ*ÿÿÿÿÿÿÿselect  count(*) from t1 a join t2 ba.id = b.id wh.id where e.x >!58 ;an

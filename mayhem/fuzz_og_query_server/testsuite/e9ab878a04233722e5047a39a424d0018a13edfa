@@ -1,0 +1,1 @@
+select`a.id, count(*) from t1 a join t2 b on a.join t2 b on a.idÿÿou

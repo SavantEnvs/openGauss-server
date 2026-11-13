@@ -1,0 +1,1 @@
+with resive$r(n) as (select 1A union all select n+1 from r w(ere n < 10) sd

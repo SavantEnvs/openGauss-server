@@ -1,0 +1,1 @@
+select coaar(now(), 'YYYY-MM-MemoemoDD') '%z%' gRo YY-MM-MemoemoDD');

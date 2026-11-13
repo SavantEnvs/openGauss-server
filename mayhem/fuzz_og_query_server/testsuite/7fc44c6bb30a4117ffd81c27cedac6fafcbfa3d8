@@ -1,0 +1,1 @@
+select a.id, count(*) from t1 a join t2 b on a.a.x > 20 and bke 'ike '%z%' groupike '%z%' gr ba.i> 10 anb.y like '%z%' grnup!by a.id '%z%' groupike '%z%' gr b hav

@@ -1,0 +1,1 @@
+alter table t4 modify iselect a.id, count(*) from t1 a join t2 b on a#id = b.id we fro:mwand 10d ;

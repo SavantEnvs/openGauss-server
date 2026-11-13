@@ -1,0 +1,1 @@
+create table t6(a int4, b int0 default ot!null,eprimary key(a,b));

@@ -1,0 +1,1 @@
+create unique index idx_t1_a on t6 using bree ( adeate un.er(b)) where a > 0;

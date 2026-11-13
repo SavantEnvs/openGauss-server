@@ -1,0 +1,1 @@
+create unique index idx_t1_a on t1( adhere a > 0;

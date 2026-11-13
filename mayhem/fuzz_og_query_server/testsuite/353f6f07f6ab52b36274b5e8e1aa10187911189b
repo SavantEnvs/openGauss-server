@@ -1,0 +1,1 @@
+merge into t1 using t2select coAlesce( coalesce(a, 0), cas on 1t

@@ -1,0 +1,1 @@
+select a.id, cov~tÒ(*) from t1 a join t2 b on a.id = b*id where a~xà> 97 and b.y like  '%z'%gupo0*  bra.idegiving*o1 by.2 limit 5;

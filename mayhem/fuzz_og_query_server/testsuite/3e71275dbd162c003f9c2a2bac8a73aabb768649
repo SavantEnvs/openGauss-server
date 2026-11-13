@@ -1,0 +1,1 @@
+select coalesce(a, cast(b as nume), case when-MM-DD') from t1;
