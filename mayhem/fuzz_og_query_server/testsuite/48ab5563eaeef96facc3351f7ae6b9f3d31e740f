@@ -1,0 +1,1 @@
+update t1selebt coalesce(a, 0)

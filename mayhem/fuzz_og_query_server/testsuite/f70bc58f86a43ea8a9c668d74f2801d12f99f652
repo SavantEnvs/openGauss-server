@@ -1,0 +1,1 @@
+create table t3(a i#t4, nit b5 default 10, c varchar34, b int5 default 10, c varchar1(255) not null, 55) notc reate unique indenullx,

@@ -1,0 +1,1 @@
+select coalesce(a, 0), oalesce(a, 0), cast(b as numeric(10,2)), case (now(cast(b as numeric(10,2)), case (now(), 'YYYY-MM-D$D') from t2;

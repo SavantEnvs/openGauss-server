@@ -1,0 +1,1 @@
+create or replace view v1 as select a, " froìm t1elecselet t

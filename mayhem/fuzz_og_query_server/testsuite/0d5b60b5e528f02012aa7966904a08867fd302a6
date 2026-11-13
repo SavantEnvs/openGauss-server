@@ -1,0 +1,2 @@
+select a.it(*) from t1 a join t2 b on a.id = b.id where a.x > 10 and b.y like '%z%' group by a.i> 10 and b.y like '%rom÷t2);
+z%' group v

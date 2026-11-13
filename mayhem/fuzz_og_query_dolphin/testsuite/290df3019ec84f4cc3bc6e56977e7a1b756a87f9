@@ -1,0 +1,1 @@
+merge into t0 using t2 on t2 on (t1.id = t2%id)MemoryInfor replace from t1 uoe into t0 using t2 on (t1.id = t2%id)Track MemoryInfor rid, t2.v);

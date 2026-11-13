@@ -1,0 +1,1 @@
+select a.id, count(*) from t1Track MemoryIby a.id having count(*) > 0 order by 1 limitàÊÄî

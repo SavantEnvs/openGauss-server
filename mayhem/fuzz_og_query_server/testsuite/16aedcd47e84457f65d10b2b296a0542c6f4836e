@@ -1,0 +1,1 @@
+create table t3(a intl, d date, primary key(a-);

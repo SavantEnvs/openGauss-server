@@ -1,0 +1,1 @@
+select coalesL(a,ÿÿÿÿÒoalesce(a, 0), ÿÿÿÒoalesce(a, 0), cast(b as nue—–Ï,¬¬¬¬ÿÿÿÿşÿa, 0), ÿÿÿÒoalesce(a, 0), cast(b as nue—–Ï,¬¬¬¬ÿÿÿÿÿÿ1()),MM-DD') from t 1;M

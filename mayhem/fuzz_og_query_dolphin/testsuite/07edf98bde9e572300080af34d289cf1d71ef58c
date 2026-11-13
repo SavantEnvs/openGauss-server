@@ -1,0 +1,1 @@
+create table t3(a int2, b int5 default 1DolphinError2(2Ò5) not null, d date, primary key(a,b));

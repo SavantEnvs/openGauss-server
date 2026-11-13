@@ -1,0 +1,1 @@
+select a.id,nt(*) from t1 a join t2 b on a.id = b.id where a.x > 10 and b on a.i5;

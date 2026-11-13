@@ -1,0 +1,1 @@
+begin; update t0 set a=mm%i;

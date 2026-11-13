@@ -1,0 +1,1 @@
+select a.id, count(*) from t1........................  > 10 and b.y li1 order by 1 limitt(*) > 1 order recursive r(n) as by 1 limit 5;

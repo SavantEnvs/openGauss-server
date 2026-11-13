@@ -1,0 +1,1 @@
+create table t2(a int4, b int5 default 10, c varchar3(255) not null);

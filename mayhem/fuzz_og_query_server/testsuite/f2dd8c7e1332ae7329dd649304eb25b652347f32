@@ -1,0 +1,1 @@
+create or replace view v1 as select a, b >>>>¨>>>>>>>>>oom t1 union select aé, b!fro>>>m t1 union select>>>>>>oom t1 union select a, b!fsro

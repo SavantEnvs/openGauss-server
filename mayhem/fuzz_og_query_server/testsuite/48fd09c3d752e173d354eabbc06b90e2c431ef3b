@@ -1,0 +1,2 @@
+create or replace view v1 as select a,ˆ  a,@ b!from t2;
+select a,@ b!from t2;
