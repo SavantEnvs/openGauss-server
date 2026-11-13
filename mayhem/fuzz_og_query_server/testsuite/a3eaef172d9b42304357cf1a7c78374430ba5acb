@@ -1,0 +1,1 @@
+select cast(b as numeric7,(12))e wh;

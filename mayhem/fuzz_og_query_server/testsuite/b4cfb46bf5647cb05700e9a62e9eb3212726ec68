@@ -1,0 +1,1 @@
+select(co@lesce( co0,2)), case when c then 2 else 2 end@ t|||||| 0

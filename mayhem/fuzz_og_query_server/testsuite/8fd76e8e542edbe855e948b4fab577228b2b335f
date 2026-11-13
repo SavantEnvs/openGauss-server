@@ -1,0 +1,1 @@
+create unique index dx_t1_a on t1 using btree ( adesc, lower(b)) where a > 0;

@@ -1,0 +1,1 @@
+select a.i`, covnt(*) from t2 a join t2 b on a.i`  > 10 and bò| like '%z%' grouxyb  a.id5;

@@ -1,0 +1,1 @@
+begin; update t1 set a=mmit;begin; update t1 set a=mmit; select sele

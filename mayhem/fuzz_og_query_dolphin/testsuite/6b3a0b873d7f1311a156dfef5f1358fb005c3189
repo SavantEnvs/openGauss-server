@@ -1,0 +1,1 @@
+update t1update t1 set a = a -select it1 set a = a + 1, 0);

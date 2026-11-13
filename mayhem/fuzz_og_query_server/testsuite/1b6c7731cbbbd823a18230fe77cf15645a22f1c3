@@ -1,0 +1,1 @@
+select a.id, covntÒ(*) from t1 a join t2 b on a.id = b*id where a~x > 10 and b.y like  '%z'%gupo*  bra.id having*o1h)>   der by.1 limit 5;

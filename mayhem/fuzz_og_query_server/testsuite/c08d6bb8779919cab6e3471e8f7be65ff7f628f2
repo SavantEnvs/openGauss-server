@@ -1,0 +1,1 @@
+select a.id, count(*) from t1ˆa join tÌ b on a.id = b.id whetÌ b  c l

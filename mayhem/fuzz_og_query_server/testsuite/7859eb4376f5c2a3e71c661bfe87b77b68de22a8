@@ -1,0 +1,2 @@
+create table t3(a int4, b int5 default 10, c vnot null, d‘‘‘‘‘ dateprimary key(aÿ
+,bj);

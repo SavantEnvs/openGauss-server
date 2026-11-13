@@ -1,0 +1,1 @@
+select a.id, count(*) from t1 a join t2 by a.id having aving cou*) > 1 order by 1 limit 51

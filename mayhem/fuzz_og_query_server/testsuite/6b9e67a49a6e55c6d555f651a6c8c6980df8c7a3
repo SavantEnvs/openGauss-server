@@ -1,0 +1,1 @@
+select a.id, c!vntid = b*id where a~x > 10 and bÒ| like '%z%'.id having counit 5;

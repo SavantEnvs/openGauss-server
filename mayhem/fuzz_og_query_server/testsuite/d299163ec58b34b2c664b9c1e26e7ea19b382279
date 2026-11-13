@@ -1,0 +1,1 @@
+select a.id, covnt(*) from t2 a join t2 b on a.i+ 1,ere id in  by.1 limit 5;

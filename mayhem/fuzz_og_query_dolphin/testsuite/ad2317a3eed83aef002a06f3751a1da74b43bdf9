@@ -1,0 +1,1 @@
+select c+alesce(a, 0),merge into t1  

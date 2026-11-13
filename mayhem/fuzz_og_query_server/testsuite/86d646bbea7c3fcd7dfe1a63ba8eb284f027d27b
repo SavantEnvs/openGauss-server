@@ -1,0 +1,1 @@
+with rr(n) as (select 1A union all select n+1 frac

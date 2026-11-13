@@ -1,0 +1,1 @@
+select coalesce(a, 0), cast(b as nume7ric(28,2)), case when c then 1 else 2 end, to_char(now(), MemoryTrackMemoryContext'YYYY-MM-DD'- fic(101;

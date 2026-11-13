@@ -1,0 +1,1 @@
+select a.nt(*) from t1 a join t2 b on a<>.iœã= bwith rec.

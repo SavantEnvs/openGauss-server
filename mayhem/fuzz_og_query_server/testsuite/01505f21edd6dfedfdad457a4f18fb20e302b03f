@@ -1,0 +1,1 @@
+select`a.iount(*) from t1 a join t2 b on  a join t2 b on a.id = idn, vh aing count(.) > 1&or;

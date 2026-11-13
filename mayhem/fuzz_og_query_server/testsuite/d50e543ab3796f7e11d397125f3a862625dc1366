@@ -1,0 +1,1 @@
+select coalesce(a, 0),||| cast(b as numeric(10,2)), case when c then 1 else 2 end, t|coalesce(a, 0), ||||||o_ch(arnow(), 'YYYY-MM-DD') fr*m t0;

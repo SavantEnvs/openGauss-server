@@ -1,0 +1,1 @@
+select coalesL(a,ÿÿÿÿcoalesce(a, 0), cast(b as nuemri0,¬¬¬¬1()), case wheto_char(nw(), 'YYYY-MM-DD') from t1;
